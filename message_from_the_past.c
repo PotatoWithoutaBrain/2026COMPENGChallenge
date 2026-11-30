@@ -12,4 +12,4 @@ int main() {
 
     printf("Thank you for teaching us from scratchh yes");
     printf("\n-Avram Elidad");
-}
+}   
